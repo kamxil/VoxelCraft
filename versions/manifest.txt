@@ -1,24 +1,24 @@
-# VoxelCraft — список версий (manifest v2)
+# VoxelCraft — version list (manifest v2)
 #
-# Формат:  версия|путь|ссылка|sha256
-#   версия  — идентификатор, например 0.7
-#   путь    — файл внутри папки versions\<версия>\, например voxelcraft.exe
-#   ссылка  — прямая ссылка на файл (GitHub Releases)
-#   sha256  — необязательная контрольная сумма (64 hex-символа)
+# Format:  version|path|url|sha256
+#   version — identifier, for example 0.7
+#   path    — file inside the versions\<version>\ folder, for example voxelcraft.exe
+#   url     — direct link to the file (GitHub Releases)
+#   sha256  — optional checksum (64 hex characters)
 #
-# Путь на .zip — архив версии (игра + ассеты одним файлом). Лаунчер качает его
-# и распаковывает в ту же папку, куда он скачался, поэтому в архиве пути уже
-# без папки версии:  voxelcraft.exe,  assets/textures/grass.png
+# A .zip path is a version archive (game + assets in one file). The launcher downloads
+# it and unpacks it into the folder it was downloaded to, so inside the archive the
+# paths have no version folder:  voxelcraft.exe,  assets/textures/grass.png
 #   0.8|VoxelCraft-0.8.zip|https://...|sha256
 #
-# Строка со звёздочкой кладётся в корень лаунчера и общая для всех версий:
+# A line with an asterisk is placed in the launcher root and is shared by all versions:
 #   *|fonts/Monocraft.ttf|https://...|sha256
 #
-# Строка с «!» - сам лаунчер: по ней он сверяет свою контрольную сумму,
-# скачивает новую, подменяет себя и перезапускается. Сумма обязательна.
+# A line with "!" is the launcher itself: it checks its own checksum against it,
+# downloads a new one, replaces itself and restarts. The checksum is required.
 #   !|launcher.exe|https://...|sha256
 #
-# Старый формат тоже понимается:
+# The old format is still understood:
 #   0.7|https://.../voxelcraft.exe
 #
 0.8.1|VoxelCraft-0.8.1.zip|https://github.com/kamxil/VoxelCraft/releases/download/v0.8.1/VoxelCraft-0.8.1.zip|e6113ac86253aaaff3bd3b20fb7b61c06dae413352c273726cd1587ae1ef6a0e
