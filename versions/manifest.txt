@@ -21,7 +21,7 @@
 # The old format is still understood:
 #   0.7|https://.../voxelcraft.exe
 #
-0.9.8|VoxelCraft-0.9.8.zip|https://github.com/kamxil/VoxelCraft/releases/download/v0.9.8/VoxelCraft-0.9.8.zip|2389656804f8f50097c3404a639d0f9f6d0c14676d47e2a85b6b050137754f10
+0.9.8|VoxelCraft-0.9.8.zip|https://github.com/kamxil/VoxelCraft/releases/download/v0.9.8/VoxelCraft-0.9.8.zip|80fab429ae9e6b776e92452ee422b0fd48ff1b32f4d766f359ac8e57ea0984eb
 0.9.7|VoxelCraft-0.9.7.zip|https://github.com/kamxil/VoxelCraft/releases/download/v0.9.7/VoxelCraft-0.9.7.zip|f31b5d8a165e996cb3e0582d37e35d583845bf0a390e61b9049cea8d95776674
 0.9.6|VoxelCraft-0.9.6.zip|https://github.com/kamxil/VoxelCraft/releases/download/v0.9.6/VoxelCraft-0.9.6.zip|ab5225734114fadc13f4f8c361fa352ad4175a80cf931390e5d05220650ce7af
 0.9.5|VoxelCraft-0.9.5.zip|https://github.com/kamxil/VoxelCraft/releases/download/v0.9.5/VoxelCraft-0.9.5.zip|701f08956e7192596198580f7722164568d273a08c38b71e12b574a3354d753c
