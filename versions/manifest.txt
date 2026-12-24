@@ -21,6 +21,7 @@
 # The old format is still understood:
 #   0.7|https://.../voxelcraft.exe
 #
+0.9.8|VoxelCraft-0.9.8.zip|https://github.com/kamxil/VoxelCraft/releases/download/v0.9.8/VoxelCraft-0.9.8.zip|ef6327376675e1bf2be5642773c33fb01fd11e505b8994d90ddb8a3fff3e6c13
 0.9.7|VoxelCraft-0.9.7.zip|https://github.com/kamxil/VoxelCraft/releases/download/v0.9.7/VoxelCraft-0.9.7.zip|f31b5d8a165e996cb3e0582d37e35d583845bf0a390e61b9049cea8d95776674
 0.9.6|VoxelCraft-0.9.6.zip|https://github.com/kamxil/VoxelCraft/releases/download/v0.9.6/VoxelCraft-0.9.6.zip|ab5225734114fadc13f4f8c361fa352ad4175a80cf931390e5d05220650ce7af
 0.9.5|VoxelCraft-0.9.5.zip|https://github.com/kamxil/VoxelCraft/releases/download/v0.9.5/VoxelCraft-0.9.5.zip|701f08956e7192596198580f7722164568d273a08c38b71e12b574a3354d753c
@@ -40,4 +41,4 @@
 0.6|voxelcraft.exe|https://github.com/kamxil/VoxelCraft/releases/download/v0.6/voxelcraft.exe|7fb972719c45554f1a88058247df9f58cf2715139bc4f9d4a1c6a738c8ead636
 0.5|voxelcraft.exe|https://github.com/kamxil/VoxelCraft/releases/download/v0.5/voxelcraft.exe|d7cf7f9c0461a04f9e69ecd41b76376c5a73a9f7f3f36eccfd04a1d08b3b4b06
 *|fonts/Monocraft.ttf|https://raw.githubusercontent.com/IdreesInc/Monocraft/v4.2.1/dist/Monocraft-ttf/Monocraft.ttf|262e31822e0a75be567b02320bfa092143d871e8a273e529d1c5ab0c04cd215f
-!|launcher.exe|https://github.com/kamxil/VoxelCraft/releases/download/v0.9.7/launcher.exe|52ce191d3451f5c8ff5989987bfca42a96e7affb31061d6cf1eca16ed83474cd
+!|launcher.exe|https://github.com/kamxil/VoxelCraft/releases/download/v0.9.8/launcher.exe|00daa115ccecbadc4153d2e49106587f084491b53ad86cfacb691d512014cefd
